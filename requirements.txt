@@ -1,0 +1,6 @@
+# PyCrack: Modular Hash Cracking Tool
+# No external dependencies required - uses only Python standard library
+
+# Optional: For better NTLM support (if needed in future)
+# passlib[ntlm]
+
